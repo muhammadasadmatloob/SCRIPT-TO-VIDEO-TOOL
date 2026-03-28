@@ -1,0 +1,39 @@
+[SCENE 1] AUDIO: Imagine selling your dream car, only for it to become your worst nightmare.
+
+PROMPT: (Extreme Close-up:1.5) A shiny silver key fob with a luxury logo being handed over from one hand to another. The background is a high-end suburban driveway at dusk, with soft golden hour lighting reflecting off a polished garage door. The hands are detailed, showing realistic skin texture and a slight tremble of excitement.
+
+[SCENE 2] AUDIO: A group of professional "buyers" arrived with cash and a smile.
+
+PROMPT: (Medium Shot:1.4) Three men in expensive, casual business attire—think polo shirts and designer watches—standing next to a massive, black luxury SUV. They are smiling warmly, one holding a leather briefcase. The setting is a clean, modern street with lush green trees. Cinematic lighting, 8k, photorealistic style.
+
+[SCENE 3] AUDIO: They asked for a test drive. One mile in, the vibe turned ice-cold.
+
+PROMPT: (Interior Shot:1.4) Inside the luxury SUV, looking from the back seat. The "buyer" in the driver's seat is looking into the rearview mirror with a sharp, predatory gaze. The owner in the passenger seat looks confused and slightly worried. The dashboard lights are glowing a soft blue, casting shadows across their faces. Intense, moody atmosphere.
+
+[SCENE 4] AUDIO: Suddenly, a hidden weapon appeared. "Get out, or else."
+
+PROMPT: (Close-up:1.5) A low-angle shot of a sleek, black metallic object being partially revealed from under a designer jacket. The focus is on the cold texture of the metal and the grip of a hand. The background is the blurred interior of the car, with a sense of sudden, sharp motion.
+
+[SCENE 5] AUDIO: In broad daylight, the 3-crore SUV vanished into thin air.
+
+PROMPT: (Wide Shot:1.3) A high-speed shot of a black SUV racing down a dusty highway, leaving a trail of white smoke and dust. The sun is setting in a vibrant orange and purple sky. The camera angle is low to the ground, giving a sense of extreme speed and power.
+
+[SCENE 6] AUDIO: This wasn't a robbery; it was a professional execution.
+
+PROMPT: (Cinematic Shot:1.4) A wall of computer monitors in a dark room, showing GPS tracking dots moving across a map of the city. One red dot is blinking rapidly before suddenly disappearing. The room is lit only by the blue glow of the screens, creating a high-tech, mysterious vibe.
+
+[SCENE 7] AUDIO: The police found the trackers... dumped in a trash can.
+
+PROMPT: (Macro Shot:1.4) A small, high-tech GPS tracking chip lying inside a rusty, dented metal trash can. It’s surrounded by shadows, with a single beam of moonlight hitting the circuit board, making the tiny green lights on the chip look like dying stars.
+
+[SCENE 8] AUDIO: The car was gone, and the "buyers"? They were ghosts.
+
+PROMPT: (Dramatic Shot:1.3) An empty, dark parking lot under a single flickering streetlamp. Rain is falling, and the wet asphalt reflects the yellow light. There is no one in sight, just a sense of cold, empty silence.
+
+[SCENE 9] AUDIO: How safe do you feel selling to a stranger?
+
+PROMPT: (Portrait Shot:1.4) A person standing in the dark, their face half-hidden in shadow, looking directly into the camera with an intense, questioning expression. Behind them, the faint, blurred lights of a distant city.
+
+[SCENE 10] AUDIO: What would you do if the person next to you pulled a gun?
+
+PROMPT: (Final Shot:1.2) A wide city skyline at midnight, thousands of tiny lights twinkling. The word "GUILTY?" appears in the sky as if made of stars, very subtle and artistic. Cinematic bokeh, 8k.

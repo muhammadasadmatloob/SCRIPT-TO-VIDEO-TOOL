@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Generated folders
+audio/
+background music/
+images/
+videos/
+final/
+
+# Models / caches / binaries
+project_cache/
+stable-diffusion/
+models/
+ffmpeg-*/
